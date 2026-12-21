@@ -1,0 +1,8 @@
+[
+  { "id": "p-101", "name": "Biscuit", "species": "dog", "born": "2023-04-12", "intake": "2026-11-02", "status": "available" },
+  { "id": "p-102", "name": "Juniper", "species": "cat", "born": "2018-12-30", "intake": "2026-10-15", "status": "available" },
+  { "id": "p-103", "name": "Pepper", "species": "rabbit", "born": "2025-01-30", "intake": "2026-12-01", "status": "available" },
+  { "id": "p-104", "name": "Admiral", "species": "dog", "born": "2017-06-03", "intake": "2026-09-21", "status": "available" },
+  { "id": "p-105", "name": "Mochi", "species": "cat", "born": "2024-08-08", "intake": "2026-11-28", "status": "adopted" },
+  { "id": "p-106", "name": "Clover", "species": "dog", "born": "2021-03-15", "intake": "2026-12-10", "status": "available" }
+]

@@ -1,0 +1,7 @@
+[
+  { "occurredAt": "2026-12-17T14:00:00Z", "outcome": "successful" },
+  { "occurredAt": "2026-12-18T23:59:59Z", "outcome": "failed" },
+  { "occurredAt": "2026-12-19T00:00:00Z", "outcome": "successful" },
+  { "occurredAt": "2026-12-19T23:58:00Z", "outcome": "failed" },
+  { "occurredAt": "2026-12-20T08:30:00Z", "outcome": "successful" }
+]

@@ -1,0 +1,12 @@
+body { background:#101421; color:#f4f6fb; font:1.15rem system-ui; margin:0 }
+main { margin:3rem auto; max-width:42rem; padding:0 1.25rem }
+h1 { font-size:clamp(2.5rem,9vw,4.5rem); margin:0 }
+.scores,.buttons { display:flex; flex-wrap:wrap; gap:.75rem; margin:.75rem 0 }
+.scores div { flex:1; padding:1rem; border-radius:.75rem; color:#101421; font-weight:700 }
+.scores strong { display:block; font-size:2rem }
+.blue { background:#a7cdff }
+.orange { background:#ffc688 }
+fieldset { margin-top:1rem; border:1px solid #78829c; border-radius:.75rem }
+button,select { font:inherit; padding:.45rem .7rem; border:1px solid #78829c; border-radius:.4rem }
+button:not(:disabled) { cursor:pointer }
+.winner { text-transform:capitalize; color:#a5f3b4; font-weight:700 }

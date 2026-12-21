@@ -1,0 +1,12 @@
+{
+  "name": "tailspin-shelter-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Tiny adoption API used to show parallel, isolated Copilot app sessions.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  }
+}

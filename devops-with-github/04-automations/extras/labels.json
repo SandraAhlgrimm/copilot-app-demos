@@ -1,0 +1,21 @@
+{
+  "note": "Labels for the triage and code review extras. Seed-Extras.ps1 creates only the missing ones. Reset-Extras.ps1 -DeleteLabels removes only entries with custom=true.",
+  "labels": [
+    { "name": "bug", "color": "d73a4a", "description": "Something isn't working", "custom": false },
+    { "name": "enhancement", "color": "a2eeef", "description": "New feature or request", "custom": false },
+    { "name": "question", "color": "d876e3", "description": "Further information is requested", "custom": false },
+    { "name": "duplicate", "color": "cfd3d7", "description": "This issue or pull request already exists", "custom": false },
+    { "name": "documentation", "color": "0075ca", "description": "Improvements or additions to documentation", "custom": false },
+    { "name": "needs-info", "color": "fbca04", "description": "Waiting on the reporter for reproduction details", "custom": true },
+    { "name": "area:cart", "color": "1d76db", "description": "cart.mjs: subtotal, badge count, formatting", "custom": true },
+    { "name": "area:shipping", "color": "1d76db", "description": "shipping.mjs: shipping fee and free-shipping cutoff", "custom": true },
+    { "name": "area:checkout", "color": "1d76db", "description": "Totals, discounts and payment flow", "custom": true },
+    { "name": "priority:p1", "color": "b60205", "description": "Wrong money amount or blocks purchase", "custom": true },
+    { "name": "priority:p2", "color": "e99695", "description": "Wrong behavior with a workaround", "custom": true },
+    { "name": "priority:p3", "color": "f9d0c4", "description": "Cosmetic or nice to have", "custom": true },
+    { "name": "triaged-by-copilot", "color": "6f42c1", "description": "Labels applied by the Issue triage automation", "custom": true },
+    { "name": "triage:corrected", "color": "5319e7", "description": "A maintainer corrected Copilot's triage; feeds the feedback coach", "custom": true },
+    { "name": "ai-review", "color": "0e8a16", "description": "Request a Copilot review from the PR review automation", "custom": true },
+    { "name": "review:feedback", "color": "5319e7", "description": "A maintainer disagreed with Copilot's review; feeds the feedback coach", "custom": true }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "source": "synthetic snapshot of SandraAhlgrimm/devops-with-github-sandbox; not live GitHub data",
+  "pullRequests": [
+    {
+      "id": "SEED-CI",
+      "title": "Add /health endpoint for uptime checks",
+      "base": "main",
+      "checks": [
+        {
+          "name": "smoke-test",
+          "conclusion": "failure",
+          "evidence": "test_health_endpoint: AssertionError: 404 != 200. server.py serves /healthz but the test and PR description use /health."
+        }
+      ],
+      "reviewDecision": null,
+      "daysSinceLastCommit": 0
+    },
+    {
+      "id": "SEED-REVIEW",
+      "title": "Let players on the same network join the game",
+      "base": "main",
+      "checks": [],
+      "reviewDecision": "CHANGES_REQUESTED",
+      "reviewEvidence": "Binding to 0.0.0.0 exposes the dev server on every network interface. Keep 127.0.0.1 as the default and make the host opt-in.",
+      "daysSinceLastCommit": 0
+    },
+    {
+      "id": "SEED-STALE",
+      "title": "Document what to do when port 4175 is busy",
+      "base": "main",
+      "checks": [],
+      "reviewDecision": null,
+      "daysSinceLastCommit": 45
+    },
+    {
+      "id": "STACK-1",
+      "title": "Add database schema and migrations",
+      "base": "main",
+      "checks": [],
+      "reviewDecision": null,
+      "daysSinceLastCommit": 0
+    },
+    {
+      "id": "STACK-2",
+      "title": "Define backend data models",
+      "base": "ringtoss/db-schema",
+      "checks": [],
+      "reviewDecision": null,
+      "daysSinceLastCommit": 0
+    },
+    {
+      "id": "STACK-3",
+      "title": "Implement REST API endpoints",
+      "base": "ringtoss/game-models",
+      "checks": [],
+      "reviewDecision": null,
+      "daysSinceLastCommit": 0
+    },
+    {
+      "id": "STACK-4",
+      "title": "Add scoring engine with streak bonuses",
+      "base": "ringtoss/api-endpoints",
+      "checks": [],
+      "reviewDecision": null,
+      "daysSinceLastCommit": 0
+    },
+    {
+      "id": "STACK-5",
+      "title": "Add React frontend game components",
+      "base": "ringtoss/scoring-engine",
+      "checks": [],
+      "reviewDecision": null,
+      "daysSinceLastCommit": 0
+    },
+    {
+      "id": "STACK-6",
+      "title": "Add test suites and documentation",
+      "base": "ringtoss/frontend-ui",
+      "checks": [],
+      "reviewDecision": null,
+      "daysSinceLastCommit": 0
+    }
+  ]
+}
